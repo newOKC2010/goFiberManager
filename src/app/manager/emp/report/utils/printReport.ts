@@ -64,7 +64,7 @@ export function printAttendanceReport(data: ReportRow[], dateFrom: string, dateT
     </style>
   </head><body>
     ${sections}
-    <script>window.onload=()=>{window.print();window.onafterprint=()=>window.close();}</script>
+    <script>document.fonts.ready.then(()=>{window.print();window.onafterprint=()=>window.close();});</script>
   </body></html>`;
 
   const w = window.open('', '_blank');
